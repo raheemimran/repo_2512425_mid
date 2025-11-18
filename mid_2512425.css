@@ -1,0 +1,32 @@
+header{
+    background-color: paleturquoise;
+    padding: 7px;
+    text-align: center;
+    border-radius: 4px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+table {
+background-color: aquamarine;
+padding: 8px;
+border: 2px solid black;
+margin: 3px solid black ;
+
+}
+
+td,th {
+padding: 4px;
+border: 2px solid black;
+margin: 2px solid black;
+border-radius: 1px;
+}
+
+h3{
+background-color:yellow ;
+color: black;
+border: 3px;
+}
+
+footer {
+    background-color: gray;
+}
